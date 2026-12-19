@@ -2,6 +2,8 @@
 
 Bu proje, Hadoop MapReduce kullanarak büyük kitap veri kümeleri üzerinde TF-IDF tabanlı bir ters dizin (inverted index) oluşturan ve WebHDFS REST API ile gerçek zamanlı arama sunan Java Swing tabanlı dağıtık bir arama motorudur.
 
+Proje raporu: [`docs/Proje_raporu.pdf`](docs/Proje_raporu.pdf)
+
 ## Çalıştırma Adımları
 
 Projeyi kendi bilgisayarınızda çalıştırmak için sırasıyla aşağıdaki adımları takip edebilirsiniz:

@@ -11,3 +11,4 @@ books/
 .project
 .settings/
 dependency-reduced-pom.xml
+.vscode/
